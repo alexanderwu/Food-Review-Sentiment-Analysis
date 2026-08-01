@@ -25,7 +25,7 @@ markupsafe==3.0.3
     #   flask
     #   jinja2
     #   werkzeug
-nltk==3.9.3
+nltk==3.10.0
     # via food-review-sentiment-analysis (pyproject.toml)
 numpy==2.4.2
     # via
